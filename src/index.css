@@ -1,0 +1,50 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  html {
+    scroll-behavior: smooth;
+    scroll-padding-top: 96px;
+  }
+
+  body {
+    @apply bg-zinc-950 text-zinc-100;
+  }
+
+  ::selection {
+    @apply bg-amber-500 text-zinc-950;
+  }
+}
+
+/* Hide third-party hosting badges / floating widgets in the bottom right corner */
+a[href*="bolt.new"][data-stop-job-id],
+a[href*="bolt.new"][data-stopjobid],
+div[data-stopjobid],
+a[data-testid="bolt-badge"],
+#bolt-badge,
+iframe[src*="bolt.new"],
+a[href*="vercel.com"],
+a[href*="vercel.app"],
+a[href*="netlify.com"],
+a[href*="render.com"],
+a[href*="railway.app"],
+a[href*="stackblitz.com"],
+a[href*="firebase.studio"],
+a[href*="studio--"][target="_blank"],
+a[href*="cloudworkstations.dev"],
+a[href*="surge.sh"],
+a[href*="pages.dev"],
+a[href*="workers.dev"],
+a[href*="webcontainer.io"],
+a[href*="dub.co"],
+a[data-censored],
+a[aria-label*="Deployed"],
+a[aria-label*="deployed"],
+a[title*="Deployed"],
+a[title*="deployed"] {
+  display: none !important;
+  visibility: hidden !important;
+  opacity: 0 !important;
+  pointer-events: none !important;
+}
